@@ -1,0 +1,8 @@
+{
+  "appId": "com.kathmandurush.game",
+  "appName": "Kathmandu Rush",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#141013"
+  }
+}
